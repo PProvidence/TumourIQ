@@ -1,0 +1,10 @@
+node_modules
+dist
+.DS_Store
+server/public
+vite.config.ts.*
+*.tar.gz
+venv
+DOWNLOAD_GUIDE.md
+attached_assets
+__pycache__/
